@@ -34,11 +34,25 @@
   }
 
   /* ------------------------------------------------------------- language */
+  const PAGE_TITLES = {
+    index: ['متحف مداد للفن العربي المعاصر — مِداد', 'MIDAD — Museum of Contemporary Arab Art'],
+    collection: ['المجموعة — مِداد', 'The Collection — MIDAD'],
+    exhibitions: ['المعارض — مِداد', 'Exhibitions — MIDAD'],
+    visit: ['الزيارة — مِداد', 'Visit — MIDAD'],
+    membership: ['العضوية — مِداد', 'Membership — MIDAD'],
+    journal: ['اليوميات — مِداد', 'Journal — MIDAD'],
+    about: ['عن المتحف — مِداد', 'About — MIDAD'],
+    contact: ['اتصل بنا — مِداد', 'Contact — MIDAD'],
+    '404': ['صفحة غير موجودة — مِداد', 'Page not found — MIDAD']
+  };
+
   function setLang(next, opts) {
     root.setAttribute('lang', next);
     root.setAttribute('dir', next === 'ar' ? 'rtl' : 'ltr');
     try { localStorage.setItem('midad-lang', next); } catch (e) {}
     $$('[data-lang-btn]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.langBtn === next)));
+    const pageTitle = PAGE_TITLES[root.dataset.page];
+    if (pageTitle) document.title = pageTitle[next === 'ar' ? 0 : 1];
     if (!opts || opts.updateUrl !== false) {
       const url = new URL(location.href);
       if (next === 'en') url.searchParams.set('lang', 'en'); else url.searchParams.delete('lang');

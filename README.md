@@ -40,5 +40,5 @@ Every plate is drawn in code from a seed per work, so no photograph of a real ar
 ## Notes
 
 - Everything is fictional: the museum, its team, the works, the prices. No payment is taken anywhere.
-- Photographs, where used, are from Pexels; sources and licences are in `CREDITS.md`.
+- No photography is used: every plate is generated in code. Typeface licences are in `CREDITS.md`.
 - Tested at 390 px and 1440 px, in Arabic (RTL) and English (LTR).

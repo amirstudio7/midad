@@ -3,8 +3,8 @@ on:
   push:
   workflow_dispatch:
 jobs:
-  unpack:
-    if: ${{ !contains(github.event.head_commit.message, '[unpack]') }}
+  publish:
+    if: ${{ !contains(github.event.head_commit.message, '[skip-deploy]') }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -15,24 +15,26 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack archive into the tree
+      - name: Sync tree from archive
         run: |
-          if [ ! -f site.zip ]; then echo "no archive to unpack"; exit 0; fi
-          unzip -o -q site.zip -d _site
-          cp -a _site/. .
-          rm -f site.zip .github/workflows/expand.yml .github/workflows/pages.yml
-      - name: Commit site files
-        run: |
+          if [ -f site.zip ]; then
+            unzip -o -q site.zip -d _site
+            cp -a _site/. .
+            rm -f site.zip
+          fi
+          rm -rf _site .github/workflows/expand.yml
           git config user.name "amirstudio7"
           git config user.email "amirstudio7@users.noreply.github.com"
           git add -A
-          git commit -m "[unpack] Add site files" || true
-          git push
+          git commit -m "[sync] site files" || true
+          git push || true
+      - name: Stage site
+        run: |
+          mkdir -p _out
+          rsync -a --exclude=.git --exclude=_out --exclude=_site ./ _out/
       - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
         with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
+          path: _out
       - id: deployment
         uses: actions/deploy-pages@v4

@@ -23,12 +23,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Replace the tree with the archive
         run: |
-          zipfile=$(ls -1 *.zip 2>/dev/null | head -1)
+          zipfile=$(ls -1t *.zip 2>/dev/null | head -1)
           if [ -z "$zipfile" ]; then echo "no archive"; exit 0; fi
           echo "unpacking $zipfile"
           mkdir -p /tmp/new
           unzip -o "$zipfile" -d /tmp/new
-          rsync -a --delete --exclude='.git' /tmp/new/ ./
+          rsync -a --delete --exclude='.git' --exclude='.github' /tmp/new/ ./
           rm -f *.zip .github/workflows/unpack.yml
           git config user.name "amirstudio7"
           git config user.email "amirstudio7@users.noreply.github.com"

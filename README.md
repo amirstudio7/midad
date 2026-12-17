@@ -1,41 +1,44 @@
 # مِداد — MIDAD
 
-A fictional museum of contemporary Arab art in Riyadh, built as a design study for Amir Studio.
+A fictional museum of contemporary Arab art in Riyadh. Design study for Amir Studio.
 
-Live site: **https://amirstudio7.github.io/midad/**
+Live: **https://amirstudio7.github.io/midad/**
 
 ## What it is
 
-Arabic-first bilingual (AR/EN) institutional site with a working language toggle and full RTL support:
+The site is the catalogue, not a brochure. The front door is the collection index: every work is a
+line in a ledger, and rooms and decades are facets that reshape that ledger. The structure of the
+site is the structure of the museum — works, rooms, decades — and exhibitions and visiting hang off
+the index rather than preceding it.
 
-- **Collection archive** — 20 invented works with live filtering by medium, decade, artist and display status, plus an index view and per-work pages with tombstone data and curatorial text.
-- **Exhibitions** — current, upcoming and past, each with dates, rooms and a curatorial note.
-- **Visit** — opening hours (today highlighted), and a four-step timed ticket flow with ticket types, capacity and a demo confirmation.
-- **Membership** — three tiers, benefits comparison, gift membership note.
-- **Journal** — five articles with full text.
-- **About** and **Contact** — institution history, building, team, governance, and a demo contact form.
+- **index.html** — the collection index: 20 works as a sortable ledger, facet filters (room, decade,
+  medium, display status), grouping by decade or by room, and a live preview plate of the focused work.
+- **works/w01–w20.html** — one catalogue entry per work: plate, tombstone (accession, medium,
+  dimensions, credit line, room, status), curatorial note, artist, previous/next in the index.
+- **exhibitions.html** — current, upcoming and archived exhibitions as dated entries.
+- **visit.html** — hours (today marked), admission, membership tiers, access.
+- **journal.html**, **journal/a1–a5.html** — five texts.
+- **about.html**, **contact.html**, **404.html**.
 
-Every artwork is generated in the browser as SVG from a seed (`assets/js/art.js`): six composition families, nine palettes. No stock artwork, no photographs of art.
+Arabic-first, bilingual AR/EN with a working toggle on every page, correct RTL, and document titles
+that switch with the language. Contrast and keyboard focus are handled throughout; the ledger is
+keyboard-navigable and the facets are real buttons with live counts.
 
-## Structure
+## How it is built
+
+Static HTML, no build step at runtime, no third-party requests. Pages are generated once by a small
+local Node script from the content model, so header, footer and index stay identical across files:
 
 ```
-index.html  collection.html  work.html  exhibitions.html  visit.html
-membership.html  journal.html  article.html  about.html  contact.html  404.html
-assets/css/site.css      design system
-assets/css/fonts.css     self-hosted @font-face
-assets/js/data.js        content model (works, artists, exhibitions, hours, tickets, tiers)
-assets/js/journal.js     article bodies
-assets/js/art.js         generative SVG artwork engine
-assets/js/app.js         language, filters, ticketing, forms, page rendering
-assets/img/              bundled photography, grain tile, favicon
-.github/workflows/pages.yml   deploy to GitHub Pages
+data.js    content model: works, artists, media, rooms, exhibitions, hours, tickets, tiers
+journal.js article bodies
+art.js     generative SVG plate engine, run at build time (no artwork photographs)
 ```
 
-Static HTML, no build step, no dependencies, no runtime third-party requests. Pages are generated once by a small local Python script (`midad_build/`, not part of this repo) so the header and footer stay identical across files; the deployed artefact is plain HTML.
+Every plate is drawn in code from a seed per work, so no photograph of a real artwork is used.
 
 ## Notes
 
-- Money and booking are simulated. Every place where a real museum would charge is marked "demo" in the interface, and no payment details are ever requested.
-- Photographs are from Pexels and are bundled locally. Sources and licences are in `CREDITS.md`.
-- Tested at 390 px and 1440 px, in both Arabic (RTL) and English (LTR).
+- Everything is fictional: the museum, its team, the works, the prices. No payment is taken anywhere.
+- Photographs, where used, are from Pexels; sources and licences are in `CREDITS.md`.
+- Tested at 390 px and 1440 px, in Arabic (RTL) and English (LTR).

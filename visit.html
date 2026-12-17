@@ -1,198 +1,165 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-page="visit">
+<html lang="ar" dir="rtl" data-title-ar="الزيارة — مِداد" data-title-en="Visit — MIDAD">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>الزيارة — مِداد</title>
-<meta name="description" content="مواعيد متحف مداد، أسعار التذاكر، وحجز التذاكر بحسب الوقت، ومعلومات الوصول.">
-<meta name="theme-color" content="#F7F5F0">
-<meta property="og:title" content="الزيارة — مِداد">
-<meta property="og:description" content="مواعيد متحف مداد، أسعار التذاكر، وحجز التذاكر بحسب الوقت، ومعلومات الوصول.">
-<meta property="og:type" content="website">
-<meta name="robots" content="index,follow">
+<meta name="description" content="مواعيد الزيارة والتذاكر والعضوية والوصول.">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-<a class="skip" href="#main"><span class="ar">تجاوز إلى المحتوى</span><span class="en">Skip to content</span></a>
-<div class="topbar">
-  <div class="wrap topbar__inner">
-    <div class="topbar__left">
-      <span class="num" data-today></span>
-      <span class="topbar__status"><i class="topbar__dot"></i><span data-open-status></span></span>
-    </div>
-    <div class="topbar__right">
-      <span class="ar">حي حطين، طريق الملك فهد، الرياض · الدخول إلى المجموعة مجاني</span>
-      <span class="en">Hittin, King Fahd Road, Riyadh · Collection entry is free</span>
-    </div>
-  </div>
-</div>
-<header class="site-header">
-  <div class="wrap header__inner">
-    <a class="brand" href="index.html" aria-label="مِداد — MIDAD">
-      <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 1.6 5.4 8.2v7.1c0 3.4 2.9 6.2 6.6 6.2s6.6-2.8 6.6-6.2V8.2L12 1.6Z" stroke="currentColor" stroke-width="1.1"/><path d="M12 8.4v9.6" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="8.4" r="1.1" fill="currentColor"/></svg>
-      <span class="brand__text">
-        <span class="brand__ar">مِداد</span>
-        <span class="brand__en">MIDAD</span>
-      </span>
-    </a>
-    <nav class="nav" aria-label="القائمة الرئيسية"><a href="collection.html"><span class="ar">المجموعة</span><span class="en">Collection</span></a><a href="exhibitions.html"><span class="ar">المعارض</span><span class="en">Exhibitions</span></a><a href="visit.html" aria-current="page"><span class="ar">الزيارة</span><span class="en">Visit</span></a><a href="membership.html"><span class="ar">العضوية</span><span class="en">Membership</span></a><a href="journal.html"><span class="ar">اليوميات</span><span class="en">Journal</span></a><a href="about.html"><span class="ar">عن المتحف</span><span class="en">About</span></a></nav>
-    <div class="header__tools">
-      <div class="langtoggle" role="group" aria-label="Language">
-        <button type="button" data-lang-btn="ar" aria-pressed="true">ع</button>
-        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-      </div>
-      <a class="btn btn--sm header__cta" href="visit.html#tickets">
-        <span class="ar">احجز تذكرة</span><span class="en">Tickets</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
-      </a>
-      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="drawer">
-        <span class="menu-btn__bars"><i></i><i></i><i></i></span>
-        <span class="ar">القائمة</span><span class="en">Menu</span>
-      </button>
-    </div>
+<header class="bar">
+  <a class="mark" href="index.html" aria-label="مِداد — MIDAD">
+    <b>مِداد</b><span>MIDAD</span>
+  </a>
+  <nav class="nav" aria-label="التنقل / Navigation"><a href="index.html"><span class="l-ar">المجموعة</span><span class="l-en">Collection</span></a><a href="exhibitions.html"><span class="l-ar">المعارض</span><span class="l-en">Exhibitions</span></a><a href="visit.html" aria-current="page"><span class="l-ar">الزيارة</span><span class="l-en">Visit</span></a><a href="journal.html"><span class="l-ar">اليوميات</span><span class="l-en">Journal</span></a><a href="about.html"><span class="l-ar">عن المتحف</span><span class="l-en">About</span></a></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
   </div>
 </header>
-<div class="drawer" id="drawer" data-open="false" aria-hidden="true">
-  <div class="drawer__top">
-    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 1.6 5.4 8.2v7.1c0 3.4 2.9 6.2 6.6 6.2s6.6-2.8 6.6-6.2V8.2L12 1.6Z" stroke="currentColor" stroke-width="1.1"/><path d="M12 8.4v9.6" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="8.4" r="1.1" fill="currentColor"/></svg><span class="brand__text"><span class="brand__ar">مِداد</span><span class="brand__en">MIDAD</span></span></a>
-    <button class="drawer__close" type="button" data-menu-close aria-label="إغلاق">
-      <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 3l10 10M13 3L3 13"/></svg>
-    </button>
+<main class="wrap page">
+  <div class="page-head">
+    <h1><span class="l-ar">الزيارة</span><span class="l-en">Visit</span></h1>
+    <span class="meta"><span class="l-ar">الدخول إلى المجموعة مجانًا</span><span class="l-en">Collection entry is free</span></span>
   </div>
-  <nav aria-label="القائمة">
-    <a href="collection.html"><span class="ar">المجموعة</span><span class="en">Collection</span><span class="xs">01</span></a><a href="exhibitions.html"><span class="ar">المعارض</span><span class="en">Exhibitions</span><span class="xs">02</span></a><a href="visit.html"><span class="ar">الزيارة</span><span class="en">Visit</span><span class="xs">03</span></a><a href="membership.html"><span class="ar">العضوية</span><span class="en">Membership</span><span class="xs">04</span></a><a href="journal.html"><span class="ar">اليوميات</span><span class="en">Journal</span><span class="xs">05</span></a><a href="about.html"><span class="ar">عن المتحف</span><span class="en">About</span><span class="xs">06</span></a>
-    <a href="contact.html"><span class="ar">اتصل بنا</span><span class="en">Contact</span><span class="xs">07</span></a>
-  </nav>
-  <div class="drawer__foot">
-    <div class="langtoggle" role="group" aria-label="Language">
-      <button type="button" data-lang-btn="ar" aria-pressed="true">عربي</button>
-      <button type="button" data-lang-btn="en" aria-pressed="false">English</button>
+  <p class="lede"><span class="l-ar">المتحف مغلق يوم الاثنين. الدخول إلى المجموعة الدائمة مجاني، والمعارض المؤقتة بتذكرة موقوتة. كل حجز في هذا الموقع محاكاة.</span><span class="l-en">The museum is closed on Mondays. Entry to the permanent collection is free; temporary exhibitions are timed-ticket. Every booking on this site is simulated.</span></p>
+  <div class="cols">
+    <div>
+      <section class="sec">
+        <h2><span class="l-ar">ساعات العمل</span><span class="l-en">Opening hours</span></h2>
+        <table class="tbl" id="hours-table">
+    <thead><tr><th><span class="l-ar">اليوم</span><span class="l-en">Day</span></th><th><span class="l-ar">يفتح</span><span class="l-en">Opens</span></th><th><span class="l-ar">يغلق</span><span class="l-en">Closes</span></th></tr></thead>
+    <tbody>
+    <tr data-day="sun">
+      <td><span class="l-ar">الأحد</span><span class="l-en">Sunday</span></td>
+      <td class="dim"><span dir="ltr">10:00</span></td>
+      <td class="dim"><span dir="ltr">20:00</span></td>
+    </tr>
+    <tr data-day="mon">
+      <td><span class="l-ar">الاثنين</span><span class="l-en">Monday</span></td>
+      <td class="dim"><span class="l-ar">مغلق</span><span class="l-en">Closed</span></td>
+      <td class="dim">—</td>
+    </tr>
+    <tr data-day="tue">
+      <td><span class="l-ar">الثلاثاء</span><span class="l-en">Tuesday</span></td>
+      <td class="dim"><span dir="ltr">10:00</span></td>
+      <td class="dim"><span dir="ltr">20:00</span></td>
+    </tr>
+    <tr data-day="wed">
+      <td><span class="l-ar">الأربعاء</span><span class="l-en">Wednesday</span></td>
+      <td class="dim"><span dir="ltr">10:00</span></td>
+      <td class="dim"><span dir="ltr">20:00</span></td>
+    </tr>
+    <tr data-day="thu">
+      <td><span class="l-ar">الخميس</span><span class="l-en">Thursday</span></td>
+      <td class="dim"><span dir="ltr">10:00</span></td>
+      <td class="dim"><span dir="ltr">22:00</span></td>
+    </tr>
+    <tr data-day="fri">
+      <td><span class="l-ar">الجمعة</span><span class="l-en">Friday</span></td>
+      <td class="dim"><span dir="ltr">16:00</span></td>
+      <td class="dim"><span dir="ltr">22:00</span></td>
+    </tr>
+    <tr data-day="sat">
+      <td><span class="l-ar">السبت</span><span class="l-en">Saturday</span></td>
+      <td class="dim"><span dir="ltr">10:00</span></td>
+      <td class="dim"><span dir="ltr">20:00</span></td>
+    </tr>
+    </tbody>
+  </table>
+      </section>
+      <section class="sec">
+        <h2><span class="l-ar">التذاكر</span><span class="l-en">Admission</span></h2>
+        <table class="tbl">
+          <thead><tr><th><span class="l-ar">الفئة</span><span class="l-en">Category</span></th><th><span class="l-ar">ملاحظة</span><span class="l-en">Note</span></th><th class="r"><span class="l-ar">السعر</span><span class="l-en">Price</span></th></tr></thead>
+          <tbody>
+          <tr><td><span class="l-ar">بالغ</span><span class="l-en">Adult</span></td><td class="dim"><span class="l-ar">١٨ سنة وأكثر</span><span class="l-en">18 and over</span></td><td class="r"><span class="l-ar">٦٠ ريال</span><span class="l-en">60 SAR</span></td></tr>
+          <tr><td><span class="l-ar">طالب</span><span class="l-en">Student</span></td><td class="dim"><span class="l-ar">بإظهار البطاقة</span><span class="l-en">With valid ID</span></td><td class="r"><span class="l-ar">٣٠ ريال</span><span class="l-en">30 SAR</span></td></tr>
+          <tr><td><span class="l-ar">عائلة</span><span class="l-en">Family</span></td><td class="dim"><span class="l-ar">حتى ٥ أفراد</span><span class="l-en">Up to 5 people</span></td><td class="r"><span class="l-ar">١٥٠ ريال</span><span class="l-en">150 SAR</span></td></tr>
+          <tr><td><span class="l-ar">طفل</span><span class="l-en">Child</span></td><td class="dim"><span class="l-ar">أقل من ١٢ سنة</span><span class="l-en">Under 12</span></td><td class="r"><span class="l-ar">مجانًا</span><span class="l-en">Free</span></td></tr>
+          <tr><td><span class="l-ar">عضو</span><span class="l-en">Member</span></td><td class="dim"><span class="l-ar">بحسب العضوية</span><span class="l-en">With membership</span></td><td class="r"><span class="l-ar">مجانًا</span><span class="l-en">Free</span></td></tr>
+          </tbody>
+        </table>
+        <p class="notice" style="margin-top:12px"><span class="l-ar">الأسعار والحجز محاكاة: لا تُطلب بيانات دفع ولا يُصدر تذكرة.</span><span class="l-en">Prices and booking are simulated: no payment details are requested and no ticket is issued.</span></p>
+      </section>
+      <section class="sec" id="membership">
+        <h2><span class="l-ar">العضوية</span><span class="l-en">Membership</span></h2>
+        <table class="tbl">
+          <thead><tr><th><span class="l-ar">الدرجة</span><span class="l-en">Tier</span></th><th><span class="l-ar">المزايا</span><span class="l-en">Benefits</span></th><th class="r"><span class="l-ar">سنويًا</span><span class="l-en">Per year</span></th></tr></thead>
+          <tbody>
+          <tr>
+            <td><span class="l-ar">صديق</span><span class="l-en">Friend</span></td>
+            <td class="dim"><span class="l-ar">دخول غير محدود للمجموعة · خصم ٢٠٪ على تذاكر المعارض · دعوة لافتتاحين في السنة · رسالة المتحف الشهرية</span><span class="l-en">Unlimited collection entry · 20% off exhibition tickets · Invitation to two openings a year · The monthly museum letter</span></td>
+            <td class="r"><span class="l-ar">٢٤٠ ريال</span><span class="l-en">240 SAR</span></td>
+          </tr>
+          <tr>
+            <td><span class="l-ar">راعٍ</span><span class="l-en">Patron</span></td>
+            <td class="dim"><span class="l-ar">كل مزايا «صديق» · دخول مجاني لكل المعارض · جولة خاصة مرتين سنويًا · أولوية في حجز القاعات · نسخة من كتيّب كل معرض</span><span class="l-en">Everything in Friend · Free entry to all exhibitions · Two private tours a year · Priority room booking · A copy of every exhibition booklet</span></td>
+            <td class="r"><span class="l-ar">٩٠٠ ريال</span><span class="l-en">900 SAR</span></td>
+          </tr>
+          <tr>
+            <td><span class="l-ar">دائرة المداد</span><span class="l-en">The Ink Circle</span></td>
+            <td class="dim"><span class="l-ar">كل مزايا «راعٍ» · عشاء سنوي مع القيّمين · زيارة مخزن المجموعة · إدراج الاسم في تقرير المتحف</span><span class="l-en">Everything in Patron · Annual dinner with the curators · A study-room visit to the store · Name listed in the museum report</span></td>
+            <td class="r"><span class="l-ar">٣٥٠٠ ريال</span><span class="l-en">3,500 SAR</span></td>
+          </tr>
+          </tbody>
+        </table>
+        <p class="notice" style="margin-top:12px"><span class="l-ar">الاشتراك محاكاة فقط، ولن تُخصم أي مبالغ. العضوية هدية ممكنة عبر صفحة التواصل.</span><span class="l-en">Joining is simulated only and no money is taken. Membership can be given as a gift through the contact page.</span></p>
+      </section>
     </div>
-    <p class="xs muted"><span class="ar">حي حطين، طريق الملك فهد، الرياض</span><span class="en">Hittin, King Fahd Road, Riyadh</span></p>
-  </div>
-</div>
-<main id="main">
-
-<section class="pagehead">
-  <div class="wrap">
-    <p class="eyebrow"><span class="ar">خطط لزيارتك</span><span class="en">Plan your visit</span></p>
-    <h1 class="pagehead__title disp"><span class="ar">الزيارة</span><span class="en">Visit</span></h1>
-    <p class="pagehead__lede"><span class="ar">الدخول إلى المجموعة الدائمة مجاني. تذاكر المعارض المؤقتة بحسب الوقت، وتُحجز في أربع خطوات. المتحف مغلق يوم الاثنين.</span>
-    <span class="en">Entry to the permanent collection is free. Temporary exhibition tickets are timed and booked in four steps. The museum is closed on Mondays.</span></p>
-  </div>
-</section>
-
-<section class="section" id="tickets">
-  <div class="wrap">
-    <div class="split split--ticket">
-      <div data-ticket></div>
-      <div class="stack-m">
-        <div>
-          <h2 class="label label--ink" style="margin-bottom:14px"><span class="ar">المواعيد</span><span class="en">Opening hours</span></h2>
-          <table class="hours" data-hours><caption class="sr-only">ساعات العمل</caption></table>
-        </div>
-        <div class="stack-s">
-          <h3 class="label label--ink"><span class="ar">الأسعار</span><span class="en">Admission</span></h3>
-          <p class="small muted"><span class="ar">المجموعة الدائمة: مجانًا. المعارض المؤقتة: ٦٠ ريالًا للبالغ، ٣٠ للطالب، ١٥٠ للعائلة، ومجانًا لمن هم أقل من ١٢ سنة وللأعضاء.</span>
-          <span class="en">Permanent collection: free. Temporary exhibitions: 60 SAR adult, 30 student, 150 family, free under 12 and for members.</span></p>
-        </div>
-        <p class="note"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.6v4M8 11.1h.01"/></svg><span><span class="ar">كل الحجز في هذه النسخة التجريبية محاكاة: لا تُطلب بيانات دفع ولا يُصدر تذكرة حقيقية.</span><span class="en">Booking in this demo is simulated: no payment details are requested and no real ticket is issued.</span></span></p>
-      </div>
+    <div>
+      <section class="sec" style="margin-top:0">
+        <h2><span class="l-ar">العنوان</span><span class="l-en">Address</span></h2>
+        <p><span class="l-ar">حي حطين، طريق الملك فهد، الرياض ١٣٥١١</span><span class="l-en">Hittin, King Fahd Road, Riyadh 13511</span></p>
+        <p><a href="tel:+966115550140" dir="ltr">+966 11 555 0140</a><br><a href="mailto:hello@midad.art">hello@midad.art</a></p>
+      </section>
+      <section class="sec">
+        <h2><span class="l-ar">الوصول</span><span class="l-en">Getting here</span></h2>
+        <p><span class="l-ar">أقرب محطة مترو على بعد ثماني دقائق سيرًا. مواقف مجانية لساعتين، والمدخل من الجهة الشمالية.</span><span class="l-en">The nearest metro station is an eight-minute walk. Free parking for two hours; the entrance is on the north side.</span></p>
+        <p><span class="l-ar">مدخل ومسار بلا درجات، ومصاعد لكل الطوابق. كراسي متحركة وكراسي قابلة للطي تُستعار من الاستقبال. جولات بلغة الإشارة يوم السبت بحجز مسبق.</span><span class="l-en">Step-free entrance and route, with lifts to every floor. Wheelchairs and folding stools can be borrowed at reception. Sign-language tours on Saturdays, booked in advance.</span></p>
+      </section>
+      <section class="sec">
+        <h2><span class="l-ar">أسئلة سريعة</span><span class="l-en">Quick answers</span></h2>
+        <p><b><span class="l-ar">هل يمكنني التصوير؟</span><span class="l-en">Can I take photographs?</span></b><br><span class="l-ar">نعم، بدون فلاش، في كل القاعات ما عدا القاعة ٧.</span><span class="l-en">Yes, without flash, in every room except room 7.</span></p>
+        <p><b><span class="l-ar">هل التذكرة صالحة ليوم كامل؟</span><span class="l-en">Is a ticket valid all day?</span></b><br><span class="l-ar">نعم، ويمكنك الخروج والعودة في اليوم نفسه.</span><span class="l-en">Yes, and you can leave and come back the same day.</span></p>
+        <p><b><span class="l-ar">ماذا لو تأخرت عن الموعد؟</span><span class="l-en">What if I miss my slot?</span></b><br><span class="l-ar">نقبل الدخول في الفترة التالية إذا توفّر مكان.</span><span class="l-en">We admit you in the next slot if there is space.</span></p>
+      </section>
     </div>
   </div>
-</section>
-
-<div class="wrap">
-  <figure>
-    <img src="assets/img/canopy-800.jpg" srcset="assets/img/canopy-800.jpg 800w, assets/img/canopy.jpg 1600w" sizes="100vw" width="1600" height="2133" alt="سقف زجاجي في بهو المتحف" loading="lazy" decoding="async" style="width:100%;max-height:min(58vh,520px);object-fit:cover">
-    <figcaption class="xs muted mt-m"><span class="ar">بهو المدخل، صباح الثلاثاء. صورة: Sonny Sixteen / Pexels.</span><span class="en">The entrance atrium on a Tuesday morning. Photograph: Sonny Sixteen / Pexels.</span></figcaption>
-  </figure>
-</div>
-
-<section class="section section--tight" id="access" style="border-top:1px solid var(--line)">
-  <div class="wrap">
-    <h2 class="shead__title" style="margin-bottom:clamp(22px,3vw,40px)"><span class="ar">الوصول والخدمات</span><span class="en">Access and services</span></h2>
-    <div class="split">
-      <div class="stack-m">
-        <div class="dl">
-          <div class="dl__row"><dt><span class="ar">العنوان</span><span class="en">Address</span></dt>
-            <dd><span class="ar">حي حطين، طريق الملك فهد<br>الرياض ١٣٥١١، المملكة العربية السعودية</span><span class="en">Hittin, King Fahd Road<br>Riyadh 13511, Saudi Arabia</span></dd></div>
-          <div class="dl__row"><dt><span class="ar">الهاتف</span><span class="en">Telephone</span></dt><dd class="num">+966 11 555 0140</dd></div>
-          <div class="dl__row"><dt><span class="ar">المواصلات</span><span class="en">Getting here</span></dt>
-            <dd><span class="ar">أقرب محطة مترو على بعد ٨ دقائق سيرًا. مواقف مجانية لساعتين، والمدخل من الجهة الشمالية.</span>
-            <span class="en">Nearest metro station is an eight-minute walk. Free parking for two hours; the entrance is on the north side.</span></dd></div>
-        </div>
-      </div>
-      <div class="stack-m">
-        <ul class="ticks">
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8.4 6.2 11.6 13 4.8"/></svg><span class="ar">مدخل ومسار بلا درجات، ومصاعد في كل الطوابق.</span><span class="en">Step-free entrance and route, with lifts to every floor.</span></li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8.4 6.2 11.6 13 4.8"/></svg><span class="ar">كراسي متحركة بعجلات، وأخرى قابلة للطي، تُستعار من الاستقبال.</span><span class="en">Wheelchairs and folding stools to borrow at reception.</span></li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8.4 6.2 11.6 13 4.8"/></svg><span class="ar">جولات بلغة الإشارة يوم السبت، بحجز مسبق.</span><span class="en">Sign-language tours on Saturdays, booked in advance.</span></li>
-          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8.4 6.2 11.6 13 4.8"/></svg><span class="ar">مقهى صغير في الفناء، ومتجر صغير عند المدخل.</span><span class="en">A small café in the courtyard and a shop at the entrance.</span></li>
-        </ul>
-        <div class="stack-s">
-          <h3 class="label label--ink"><span class="ar">أسئلة متكررة</span><span class="en">Questions</span></h3>
-          <details class="stack-s"><summary class="small" style="cursor:pointer;padding-block:10px;border-bottom:1px solid var(--line-soft)"><span class="ar">هل يمكنني التصوير؟</span><span class="en">Can I take photographs?</span></summary>
-            <p class="small muted" style="padding-block:10px"><span class="ar">نعم، بدون فلاش، في كل القاعات ما عدا القاعة ٧ حيث يُعرض الفيديو.</span><span class="en">Yes, without flash, in every room except room 7, where the video is shown.</span></p></details>
-          <details class="stack-s"><summary class="small" style="cursor:pointer;padding-block:10px;border-bottom:1px solid var(--line-soft)"><span class="ar">هل يمكنني الخروج والعودة في اليوم نفسه؟</span><span class="en">Can I leave and come back the same day?</span></summary>
-            <p class="small muted" style="padding-block:10px"><span class="ar">نعم، التذكرة صالحة ليوم الزيارة كاملًا.</span><span class="en">Yes, a ticket is valid for the whole day of your visit.</span></p></details>
-          <details class="stack-s"><summary class="small" style="cursor:pointer;padding-block:10px;border-bottom:1px solid var(--line-soft)"><span class="ar">ماذا لو تأخرت عن موعد التذكرة؟</span><span class="en">What if I miss my slot?</span></summary>
-            <p class="small muted" style="padding-block:10px"><span class="ar">نقبل الدخول في الفترة التالية إذا توفّر مكان. في عطلة نهاية الأسبوع قد تحتاج للانتظار.</span><span class="en">We admit you in the next slot if there is space. At weekends you may need to wait.</span></p></details>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 1.6 5.4 8.2v7.1c0 3.4 2.9 6.2 6.6 6.2s6.6-2.8 6.6-6.2V8.2L12 1.6Z" stroke="currentColor" stroke-width="1.1"/><path d="M12 8.4v9.6" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="8.4" r="1.1" fill="currentColor"/></svg><span class="brand__text"><span class="brand__ar">مِداد</span><span class="brand__en">MIDAD</span></span></a>
-        <p class="small muted mt-m" style="max-width:26em">
-          <span class="ar">متحف للفن العربي المعاصر في الرياض. سبع قاعات، ومجموعة دائمة، وبرنامج معارض مؤقتة على مدار السنة.</span>
-          <span class="en">A museum of contemporary Arab art in Riyadh. Seven rooms, a permanent collection, and a year-round exhibition programme.</span>
-        </p>
-      </div>
-      <div class="footer__col">
-        <h3><span class="ar">تصفح</span><span class="en">Explore</span></h3>
-        <ul>
-          <li><a href="collection.html"><span class="ar">المجموعة</span><span class="en">Collection</span></a></li>
-          <li><a href="exhibitions.html"><span class="ar">المعارض</span><span class="en">Exhibitions</span></a></li>
-          <li><a href="journal.html"><span class="ar">اليوميات</span><span class="en">Journal</span></a></li>
-          <li><a href="about.html"><span class="ar">عن المتحف</span><span class="en">About</span></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3><span class="ar">الزيارة</span><span class="en">Visit</span></h3>
-        <ul>
-          <li><a href="visit.html"><span class="ar">المواعيد والتذاكر</span><span class="en">Hours &amp; tickets</span></a></li>
-          <li><a href="membership.html"><span class="ar">العضوية</span><span class="en">Membership</span></a></li>
-          <li><a href="visit.html#access"><span class="ar">الوصول والخدمات</span><span class="en">Access</span></a></li>
-          <li><a href="contact.html"><span class="ar">اتصل بنا</span><span class="en">Contact</span></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3><span class="ar">العنوان</span><span class="en">Find us</span></h3>
-        <ul>
-          <li><span class="ar">حي حطين، طريق الملك فهد<br>الرياض ١٣٥١١، السعودية</span><span class="en">Hittin, King Fahd Road<br>Riyadh 13511, Saudi Arabia</span></li>
-          <li><a href="tel:+966115550140" class="num">+966 11 555 0140</a></li>
-          <li><a href="mailto:hello@midad.art">hello@midad.art</a></li>
-        </ul>
-      </div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <h4><span class="l-ar">المواعيد</span><span class="l-en">Hours</span></h4>
+      <p id="foot-hours"><span class="l-ar">الثلاثاء — الأحد ١٠:٠٠ — ٢٠:٠٠</span><span class="l-en">Tue — Sun, 10:00 — 20:00</span></p>
+      <p><a href="visit.html"><span class="l-ar">المواعيد والتذاكر</span><span class="l-en">Hours and tickets</span> →</a></p>
     </div>
-    <div class="footer__bottom">
-      <span>© 2026 MIDAD · <span class="ar">جميع الحقوق محفوظة</span><span class="en">All rights reserved</span></span>
-      <span>
-        <span class="ar">متحف متخيَّل — مشروع تصميم من استوديو أمير</span>
-        <span class="en">A fictional museum — a design study by Amir Studio</span>
-      </span>
-      <span><a href="CREDITS.md"><span class="ar">حقوق الصور</span><span class="en">Image credits</span></a></span>
+    <div>
+      <h4><span class="l-ar">المعروض الآن</span><span class="l-en">On now</span></h4>
+      <p><span class="l-ar">المداد الأخير</span><span class="l-en">The Last Ink</span></p>
+      <p class="meta"><span class="l-ar">٤ ديسمبر ٢٠٢٦ — ١٤ مارس ٢٠٢٧</span><span class="l-en">4 December 2026 — 14 March 2027</span></p>
+      <p><a href="exhibitions.html"><span class="l-ar">كل المعارض</span><span class="l-en">All exhibitions</span> →</a></p>
     </div>
+    <div>
+      <h4><span class="l-ar">العنوان</span><span class="l-en">Address</span></h4>
+      <p><span class="l-ar">حي حطين، طريق الملك فهد، الرياض ١٣٥١١</span><span class="l-en">Hittin, King Fahd Road, Riyadh 13511</span></p>
+      <p><a href="tel:+966115550140" dir="ltr">+966 11 555 0140</a> · <a href="mailto:hello@midad.art">hello@midad.art</a></p>
+    </div>
+    <div>
+      <h4><span class="l-ar">المتحف</span><span class="l-en">The museum</span></h4>
+      <p><a href="about.html"><span class="l-ar">عن المتحف</span><span class="l-en">About</span></a> · <a href="visit.html#membership"><span class="l-ar">العضوية</span><span class="l-en">Membership</span></a></p>
+      <p><a href="contact.html"><span class="l-ar">تواصل</span><span class="l-en">Contact</span></a> · <a href="journal.html"><span class="l-ar">اليوميات</span><span class="l-en">Journal</span></a></p>
+      <p><a href="CREDITS.md"><span class="l-ar">الصور والاعتمادات</span><span class="l-en">Credits</span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span><span class="l-ar">© ٢٠٢٦ متحف مداد</span><span class="l-en">© 2026 MIDAD Museum</span></span>
+    <span><span class="l-ar">موقع توضيحي من أمير ستوديو: المتحف والأعمال والأسعار خيالية، ولا يوجد دفع حقيقي.</span><span class="l-en">Demonstration site by Amir Studio: the museum, works and prices are fictional, and no payment is taken.</span></span>
+    <span class="sp"><span class="l-ar">الرياض</span><span class="l-en">Riyadh</span></span>
   </div>
 </footer>
-<script src="assets/js/data.js" defer></script><script src="assets/js/journal.js" defer></script><script src="assets/js/art.js" defer></script><script src="assets/js/app.js" defer></script>
+<script src="assets/js/app.js" defer></script>
 </body>
 </html>

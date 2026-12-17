@@ -1,215 +1,98 @@
 <!doctype html>
-<html lang="ar" dir="rtl" data-page="contact">
+<html lang="ar" dir="rtl" data-title-ar="تواصل — مِداد" data-title-en="Contact — MIDAD">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>اتصل بنا — مِداد</title>
-<meta name="description" content="تواصل مع متحف مداد: العنوان، الهاتف، البريد، ونموذج تجريبي.">
-<meta name="theme-color" content="#F7F5F0">
-<meta property="og:title" content="اتصل بنا — مِداد">
-<meta property="og:description" content="تواصل مع متحف مداد: العنوان، الهاتف، البريد، ونموذج تجريبي.">
-<meta property="og:type" content="website">
-<meta name="robots" content="index,follow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تواصل — مِداد</title>
+<meta name="description" content="تواصل مع متحف مداد.">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/ibm-plex-sans-arabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-<a class="skip" href="#main"><span class="ar">تجاوز إلى المحتوى</span><span class="en">Skip to content</span></a>
-<div class="topbar">
-  <div class="wrap topbar__inner">
-    <div class="topbar__left">
-      <span class="num" data-today></span>
-      <span class="topbar__status"><i class="topbar__dot"></i><span data-open-status></span></span>
-    </div>
-    <div class="topbar__right">
-      <span class="ar">حي حطين، طريق الملك فهد، الرياض · الدخول إلى المجموعة مجاني</span>
-      <span class="en">Hittin, King Fahd Road, Riyadh · Collection entry is free</span>
-    </div>
-  </div>
-</div>
-<header class="site-header">
-  <div class="wrap header__inner">
-    <a class="brand" href="index.html" aria-label="مِداد — MIDAD">
-      <svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 1.6 5.4 8.2v7.1c0 3.4 2.9 6.2 6.6 6.2s6.6-2.8 6.6-6.2V8.2L12 1.6Z" stroke="currentColor" stroke-width="1.1"/><path d="M12 8.4v9.6" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="8.4" r="1.1" fill="currentColor"/></svg>
-      <span class="brand__text">
-        <span class="brand__ar">مِداد</span>
-        <span class="brand__en">MIDAD</span>
-      </span>
-    </a>
-    <nav class="nav" aria-label="القائمة الرئيسية"><a href="collection.html"><span class="ar">المجموعة</span><span class="en">Collection</span></a><a href="exhibitions.html"><span class="ar">المعارض</span><span class="en">Exhibitions</span></a><a href="visit.html"><span class="ar">الزيارة</span><span class="en">Visit</span></a><a href="membership.html"><span class="ar">العضوية</span><span class="en">Membership</span></a><a href="journal.html"><span class="ar">اليوميات</span><span class="en">Journal</span></a><a href="about.html"><span class="ar">عن المتحف</span><span class="en">About</span></a></nav>
-    <div class="header__tools">
-      <div class="langtoggle" role="group" aria-label="Language">
-        <button type="button" data-lang-btn="ar" aria-pressed="true">ع</button>
-        <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-      </div>
-      <a class="btn btn--sm header__cta" href="visit.html#tickets">
-        <span class="ar">احجز تذكرة</span><span class="en">Tickets</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
-      </a>
-      <button class="menu-btn" type="button" data-menu-open aria-expanded="false" aria-controls="drawer">
-        <span class="menu-btn__bars"><i></i><i></i><i></i></span>
-        <span class="ar">القائمة</span><span class="en">Menu</span>
-      </button>
-    </div>
+<header class="bar">
+  <a class="mark" href="index.html" aria-label="مِداد — MIDAD">
+    <b>مِداد</b><span>MIDAD</span>
+  </a>
+  <nav class="nav" aria-label="التنقل / Navigation"><a href="index.html"><span class="l-ar">المجموعة</span><span class="l-en">Collection</span></a><a href="exhibitions.html"><span class="l-ar">المعارض</span><span class="l-en">Exhibitions</span></a><a href="visit.html"><span class="l-ar">الزيارة</span><span class="l-en">Visit</span></a><a href="journal.html"><span class="l-ar">اليوميات</span><span class="l-en">Journal</span></a><a href="about.html"><span class="l-ar">عن المتحف</span><span class="l-en">About</span></a></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-lang="ar" aria-pressed="true">ع</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
   </div>
 </header>
-<div class="drawer" id="drawer" data-open="false" aria-hidden="true">
-  <div class="drawer__top">
-    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 1.6 5.4 8.2v7.1c0 3.4 2.9 6.2 6.6 6.2s6.6-2.8 6.6-6.2V8.2L12 1.6Z" stroke="currentColor" stroke-width="1.1"/><path d="M12 8.4v9.6" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="8.4" r="1.1" fill="currentColor"/></svg><span class="brand__text"><span class="brand__ar">مِداد</span><span class="brand__en">MIDAD</span></span></a>
-    <button class="drawer__close" type="button" data-menu-close aria-label="إغلاق">
-      <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 3l10 10M13 3L3 13"/></svg>
-    </button>
+<main class="wrap page">
+  <div class="page-head">
+    <h1><span class="l-ar">تواصل</span><span class="l-en">Contact</span></h1>
+    <span class="meta"><span class="l-ar">نجيب في ثلاثة أيام عمل</span><span class="l-en">We answer within three working days</span></span>
   </div>
-  <nav aria-label="القائمة">
-    <a href="collection.html"><span class="ar">المجموعة</span><span class="en">Collection</span><span class="xs">01</span></a><a href="exhibitions.html"><span class="ar">المعارض</span><span class="en">Exhibitions</span><span class="xs">02</span></a><a href="visit.html"><span class="ar">الزيارة</span><span class="en">Visit</span><span class="xs">03</span></a><a href="membership.html"><span class="ar">العضوية</span><span class="en">Membership</span><span class="xs">04</span></a><a href="journal.html"><span class="ar">اليوميات</span><span class="en">Journal</span><span class="xs">05</span></a><a href="about.html"><span class="ar">عن المتحف</span><span class="en">About</span><span class="xs">06</span></a>
-    <a href="contact.html"><span class="ar">اتصل بنا</span><span class="en">Contact</span><span class="xs">07</span></a>
-  </nav>
-  <div class="drawer__foot">
-    <div class="langtoggle" role="group" aria-label="Language">
-      <button type="button" data-lang-btn="ar" aria-pressed="true">عربي</button>
-      <button type="button" data-lang-btn="en" aria-pressed="false">English</button>
-    </div>
-    <p class="xs muted"><span class="ar">حي حطين، طريق الملك فهد، الرياض</span><span class="en">Hittin, King Fahd Road, Riyadh</span></p>
-  </div>
-</div>
-<main id="main">
-
-<section class="pagehead">
-  <div class="wrap">
-    <p class="eyebrow"><span class="ar">اتصل بنا</span><span class="en">Contact</span></p>
-    <h1 class="pagehead__title disp"><span class="ar">اكتب إلينا</span><span class="en">Write to us</span></h1>
-    <p class="pagehead__lede"><span class="ar">للاستفسارات عن المجموعة والعضوية والإعلام والزيارات المدرسية. نجيب في غضون ثلاثة أيام عمل.</span>
-    <span class="en">For questions about the collection, membership, press, and school visits. We answer within three working days.</span></p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="wrap contactgrid">
+  <div class="cols">
     <div>
-      <h2 class="label label--ink" style="margin-bottom:18px"><span class="ar">نموذج</span><span class="en">Send a message</span></h2>
-      <form data-form novalidate class="formrow">
-        <div class="formrow formrow--2">
-          <div class="field">
-            <label for="c-name"><span class="ar">الاسم</span><span class="en">Name</span></label>
-            <input class="input input--boxed" id="c-name" name="name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="c-email"><span class="ar">البريد الإلكتروني</span><span class="en">Email</span></label>
-            <input class="input input--boxed" id="c-email" name="email" type="email" autocomplete="email" required>
-          </div>
+      <p class="lede"><span class="l-ar">للاستفسارات عن المجموعة والعضوية والإعلام والزيارات المدرسية.</span><span class="l-en">For questions about the collection, membership, press and school visits.</span></p>
+      <form class="form" id="contact-form" novalidate style="margin-top:24px">
+        <div class="field"><label for="f-name"><span class="l-ar">الاسم</span><span class="l-en">Name</span></label><input id="f-name" name="name" type="text" autocomplete="name"></div>
+        <div class="field"><label for="f-email"><span class="l-ar">البريد الإلكتروني</span><span class="l-en">Email</span></label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+        <div class="field"><label for="f-subject"><span class="l-ar">الموضوع</span><span class="l-en">Subject</span></label>
+          <select id="f-subject" name="subject">
+            <option data-ar="سؤال عام" data-en="General enquiry">سؤال عام</option>
+            <option data-ar="المجموعة" data-en="Collection">المجموعة</option>
+            <option data-ar="العضوية" data-en="Membership">العضوية</option>
+            <option data-ar="الصحافة" data-en="Press">الصحافة</option>
+            <option data-ar="زيارة مدرسية" data-en="School visit">زيارة مدرسية</option>
+            <option data-ar="الوصول" data-en="Access">الوصول</option>
+          </select>
         </div>
-        <div class="field">
-          <label for="c-subject"><span class="ar">الموضوع</span><span class="en">Subject</span></label>
-          <span class="selectwrap" style="display:block">
-            <select class="input input--boxed" id="c-subject" name="subject" style="width:100%;padding:12px 14px">
-              <option>سؤال عام / General enquiry</option>
-              <option>المجموعة / Collection</option>
-              <option>العضوية / Membership</option>
-              <option>الصحافة / Press</option>
-              <option>زيارة مدرسية / School visit</option>
-              <option>الوصول / Access</option>
-            </select>
-          </span>
-        </div>
-        <div class="field">
-          <label for="c-msg"><span class="ar">الرسالة</span><span class="en">Message</span></label>
-          <textarea class="input input--boxed" id="c-msg" name="message" data-message rows="6" required></textarea>
-        </div>
-        <div class="row-between">
-          <button class="btn" type="submit"><span class="ar">إرسال</span><span class="en">Send</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></button>
-          <span class="demo"><i></i><span class="ar">نموذج تجريبي</span><span class="en">Demo form</span></span>
-        </div>
-        <p class="xs" data-status role="status"></p>
-        <p class="note"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 4.6v4M8 11.1h.01"/></svg><span><span class="ar">هذا النموذج لا يرسل أي بريد فعليًا. للتواصل الحقيقي استخدم البريد أو الهاتف في العمود المقابل.</span><span class="en">This form sends nothing. For a real enquiry use the email or telephone in the next column.</span></span></p>
+        <div class="field"><label for="f-message"><span class="l-ar">الرسالة</span><span class="l-en">Message</span></label><textarea id="f-message" name="message"></textarea></div>
+        <button class="btn" type="submit"><span class="l-ar">إرسال</span><span class="l-en">Send</span></button>
+        <p class="demo" id="form-demo"><span class="l-ar">نموذج تجريبي: لا يُرسل أي بريد فعليًا. للتواصل الحقيقي استخدم البريد أو الهاتف في العمود المجاور.</span><span class="l-en">Demo form: nothing is actually sent. For a real enquiry use the email or telephone beside it.</span></p>
       </form>
     </div>
-    <div class="stack-m">
-      <div class="dl">
-        <div class="dl__row"><dt><span class="ar">العنوان</span><span class="en">Address</span></dt>
-          <dd><span class="ar">متحف مداد<br>حي حطين، طريق الملك فهد<br>الرياض ١٣٥١١، السعودية</span><span class="en">MIDAD Museum<br>Hittin, King Fahd Road<br>Riyadh 13511, Saudi Arabia</span></dd></div>
-        <div class="dl__row"><dt><span class="ar">الهاتف</span><span class="en">Telephone</span></dt><dd class="num">+966 11 555 0140</dd></div>
-        <div class="dl__row"><dt><span class="ar">البريد</span><span class="en">Email</span></dt><dd>hello@midad.art</dd></div>
-        <div class="dl__row"><dt><span class="ar">الصحافة</span><span class="en">Press</span></dt><dd>press@midad.art</dd></div>
-        <div class="dl__row"><dt><span class="ar">المواعيد</span><span class="en">Hours</span></dt>
-          <dd><span class="ar">الثلاثاء — الأحد، ١٠:٠٠ — ٢٠:٠٠<br>الخميس والجمعة حتى ٢٢:٠٠ · الاثنين مغلق</span>
-          <span class="en">Tuesday — Sunday, 10:00 — 20:00<br>Thursday and Friday until 22:00 · Closed Monday</span></dd></div>
-      </div>
-      <div class="map">
-<svg viewBox="0 0 600 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="خريطة تخطيطية لموقع المتحف">
-  <rect width="600" height="420" fill="#EFEBE2"/>
-  <g stroke="#131110" stroke-opacity=".12" fill="none">
-    <path d="M-20 300 L620 240" stroke-width="10"/>
-    <path d="M-20 300 L620 240" stroke-width="1"/>
-    <path d="M120 -20 L200 440" stroke-width="6"/>
-    <path d="M420 -20 L380 440" stroke-width="4"/>
-    <path d="M-20 120 L620 80" stroke-width="3"/>
-    <path d="M-20 380 L620 340" stroke-width="3"/>
-    <path d="M250 -20 L300 440" stroke-width="2"/>
-  </g>
-  <rect x="200" y="150" width="150" height="110" fill="#131110" fill-opacity=".06" stroke="#131110" stroke-opacity=".18"/>
-  <text x="275" y="212" text-anchor="middle" font-family="IBM Plex Sans Arabic, sans-serif" font-size="13" fill="#131110" fill-opacity=".55">مِداد</text>
-  <circle cx="275" cy="240" r="7" fill="#9C3A22"/>
-  <circle cx="275" cy="240" r="14" fill="none" stroke="#9C3A22" stroke-opacity=".45"/>
-  <text x="30" y="290" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#131110" fill-opacity=".5">طريق الملك فهد</text>
-  <text x="430" y="60" font-family="IBM Plex Sans Arabic, sans-serif" font-size="11" fill="#131110" fill-opacity=".5">حي حطين</text>
-  <g font-family="IBM Plex Sans Arabic, sans-serif" font-size="10" fill="#131110" fill-opacity=".35">
-    <text x="14" y="410">خريطة تخطيطية — ليست مقياسًا</text>
-  </g>
-</svg>
-</div>
-      <p class="xs muted"><span class="ar">الوصول بالسيارة من طريق الملك فهد، ثم المدخل الشمالي. مواقف مجانية لساعتين.</span><span class="en">By car from King Fahd Road, then the north entrance. Free parking for two hours.</span></p>
+    <div>
+      <section class="sec" style="margin-top:0">
+        <h2><span class="l-ar">العنوان</span><span class="l-en">Address</span></h2>
+        <p><span class="l-ar">متحف مداد</span><span class="l-en">MIDAD Museum</span><br><span class="l-ar">حي حطين، طريق الملك فهد، الرياض ١٣٥١١</span><span class="l-en">Hittin, King Fahd Road, Riyadh 13511</span></p>
+      </section>
+      <section class="sec">
+        <h2><span class="l-ar">الهاتف والبريد</span><span class="l-en">Telephone and email</span></h2>
+        <p dir="ltr" style="text-align:start">+966 11 555 0140<br>hello@midad.art<br>press@midad.art</p>
+      </section>
+      <section class="sec">
+        <h2><span class="l-ar">المواعيد</span><span class="l-en">Hours</span></h2>
+        <p><span class="l-ar">الثلاثاء — الأحد، ١٠:٠٠ — ٢٠:٠٠<br>الخميس والجمعة حتى ٢٢:٠٠<br>الاثنين مغلق</span><span class="l-en">Tuesday — Sunday, 10:00 — 20:00<br>Thursday and Friday until 22:00<br>Closed Monday</span></p>
+        <p><a href="visit.html" style="border-bottom:1px solid var(--ink)"><span class="l-ar">خطط لزيارتك</span><span class="l-en">Plan a visit</span> →</a></p>
+      </section>
     </div>
   </div>
-</section>
-
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 1.6 5.4 8.2v7.1c0 3.4 2.9 6.2 6.6 6.2s6.6-2.8 6.6-6.2V8.2L12 1.6Z" stroke="currentColor" stroke-width="1.1"/><path d="M12 8.4v9.6" stroke="currentColor" stroke-width="1.1"/><circle cx="12" cy="8.4" r="1.1" fill="currentColor"/></svg><span class="brand__text"><span class="brand__ar">مِداد</span><span class="brand__en">MIDAD</span></span></a>
-        <p class="small muted mt-m" style="max-width:26em">
-          <span class="ar">متحف للفن العربي المعاصر في الرياض. سبع قاعات، ومجموعة دائمة، وبرنامج معارض مؤقتة على مدار السنة.</span>
-          <span class="en">A museum of contemporary Arab art in Riyadh. Seven rooms, a permanent collection, and a year-round exhibition programme.</span>
-        </p>
-      </div>
-      <div class="footer__col">
-        <h3><span class="ar">تصفح</span><span class="en">Explore</span></h3>
-        <ul>
-          <li><a href="collection.html"><span class="ar">المجموعة</span><span class="en">Collection</span></a></li>
-          <li><a href="exhibitions.html"><span class="ar">المعارض</span><span class="en">Exhibitions</span></a></li>
-          <li><a href="journal.html"><span class="ar">اليوميات</span><span class="en">Journal</span></a></li>
-          <li><a href="about.html"><span class="ar">عن المتحف</span><span class="en">About</span></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3><span class="ar">الزيارة</span><span class="en">Visit</span></h3>
-        <ul>
-          <li><a href="visit.html"><span class="ar">المواعيد والتذاكر</span><span class="en">Hours &amp; tickets</span></a></li>
-          <li><a href="membership.html"><span class="ar">العضوية</span><span class="en">Membership</span></a></li>
-          <li><a href="visit.html#access"><span class="ar">الوصول والخدمات</span><span class="en">Access</span></a></li>
-          <li><a href="contact.html"><span class="ar">اتصل بنا</span><span class="en">Contact</span></a></li>
-        </ul>
-      </div>
-      <div class="footer__col">
-        <h3><span class="ar">العنوان</span><span class="en">Find us</span></h3>
-        <ul>
-          <li><span class="ar">حي حطين، طريق الملك فهد<br>الرياض ١٣٥١١، السعودية</span><span class="en">Hittin, King Fahd Road<br>Riyadh 13511, Saudi Arabia</span></li>
-          <li><a href="tel:+966115550140" class="num">+966 11 555 0140</a></li>
-          <li><a href="mailto:hello@midad.art">hello@midad.art</a></li>
-        </ul>
-      </div>
+<footer class="foot">
+  <div class="foot-grid">
+    <div>
+      <h4><span class="l-ar">المواعيد</span><span class="l-en">Hours</span></h4>
+      <p id="foot-hours"><span class="l-ar">الثلاثاء — الأحد ١٠:٠٠ — ٢٠:٠٠</span><span class="l-en">Tue — Sun, 10:00 — 20:00</span></p>
+      <p><a href="visit.html"><span class="l-ar">المواعيد والتذاكر</span><span class="l-en">Hours and tickets</span> →</a></p>
     </div>
-    <div class="footer__bottom">
-      <span>© 2026 MIDAD · <span class="ar">جميع الحقوق محفوظة</span><span class="en">All rights reserved</span></span>
-      <span>
-        <span class="ar">متحف متخيَّل — مشروع تصميم من استوديو أمير</span>
-        <span class="en">A fictional museum — a design study by Amir Studio</span>
-      </span>
-      <span><a href="CREDITS.md"><span class="ar">حقوق الصور</span><span class="en">Image credits</span></a></span>
+    <div>
+      <h4><span class="l-ar">المعروض الآن</span><span class="l-en">On now</span></h4>
+      <p><span class="l-ar">المداد الأخير</span><span class="l-en">The Last Ink</span></p>
+      <p class="meta"><span class="l-ar">٤ ديسمبر ٢٠٢٦ — ١٤ مارس ٢٠٢٧</span><span class="l-en">4 December 2026 — 14 March 2027</span></p>
+      <p><a href="exhibitions.html"><span class="l-ar">كل المعارض</span><span class="l-en">All exhibitions</span> →</a></p>
     </div>
+    <div>
+      <h4><span class="l-ar">العنوان</span><span class="l-en">Address</span></h4>
+      <p><span class="l-ar">حي حطين، طريق الملك فهد، الرياض ١٣٥١١</span><span class="l-en">Hittin, King Fahd Road, Riyadh 13511</span></p>
+      <p><a href="tel:+966115550140" dir="ltr">+966 11 555 0140</a> · <a href="mailto:hello@midad.art">hello@midad.art</a></p>
+    </div>
+    <div>
+      <h4><span class="l-ar">المتحف</span><span class="l-en">The museum</span></h4>
+      <p><a href="about.html"><span class="l-ar">عن المتحف</span><span class="l-en">About</span></a> · <a href="visit.html#membership"><span class="l-ar">العضوية</span><span class="l-en">Membership</span></a></p>
+      <p><a href="contact.html"><span class="l-ar">تواصل</span><span class="l-en">Contact</span></a> · <a href="journal.html"><span class="l-ar">اليوميات</span><span class="l-en">Journal</span></a></p>
+      <p><a href="CREDITS.md"><span class="l-ar">الصور والاعتمادات</span><span class="l-en">Credits</span></a></p>
+    </div>
+  </div>
+  <div class="foot-base">
+    <span><span class="l-ar">© ٢٠٢٦ متحف مداد</span><span class="l-en">© 2026 MIDAD Museum</span></span>
+    <span><span class="l-ar">موقع توضيحي من أمير ستوديو: المتحف والأعمال والأسعار خيالية، ولا يوجد دفع حقيقي.</span><span class="l-en">Demonstration site by Amir Studio: the museum, works and prices are fictional, and no payment is taken.</span></span>
+    <span class="sp"><span class="l-ar">الرياض</span><span class="l-en">Riyadh</span></span>
   </div>
 </footer>
-<script src="assets/js/data.js" defer></script><script src="assets/js/journal.js" defer></script><script src="assets/js/art.js" defer></script><script src="assets/js/app.js" defer></script>
+<script src="assets/js/app.js" defer></script>
 </body>
 </html>

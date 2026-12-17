@@ -1,0 +1,36 @@
+name: expand
+on:
+  push:
+    branches: [main]
+    paths: ['site.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  actions: write
+jobs:
+  expand:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack archive
+        run: |
+          unzip -o site.zip -d .
+          rm -f site.zip
+      - name: Commit files
+        run: |
+          git config user.name "amirstudio7"
+          git config user.email "amirstudio7@users.noreply.github.com"
+          git add -A
+          git commit -m "Add site files" || true
+          git push
+      - name: Enable Pages
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api --method POST "repos/${{ github.repository }}/pages" -f build_type=workflow || true
+      - name: Trigger deploy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 6
+          gh workflow run pages.yml --ref main || true
